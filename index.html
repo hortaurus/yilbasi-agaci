@@ -6,13 +6,13 @@
 <title>Yılbaşı Ağacı Testi</title>
 <meta name="description" content="Soruları çöz, süsünü ağaca as. En iyi tanıyan en üstte.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f3c98b">
+<meta name="theme-color" content="#1b2a6b">
 <meta name="referrer" content="no-referrer">
 <meta property="og:title" content="Beni ne kadar tanıyorsun?">
 <meta property="og:description" content="Soruları çöz, süsünü ağaca as. En iyi tanıyan en üstte.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hortaurus.github.io/yilbasi-agaci/">
-<meta property="og:image" content="https://hortaurus.github.io/yilbasi-agaci/onizleme.png">
+<meta property="og:image" content="https://hortaurus.github.io/yilbasi-agaci/onizleme-2.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l9 11h-4l7 9H4l7-9H7z' fill='%231f6b4f'/%3E%3Cpath d='M13 22h6v7h-6z' fill='%23a8643a'/%3E%3C/svg%3E">
 <style>
@@ -20,22 +20,29 @@
 @font-face{font-family:Grand;font-weight:800;font-display:swap;src:url(fonts/grandstander-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+2000-206F}
 @font-face{font-family:Fig;font-weight:300 900;font-display:swap;src:url(fonts/figtree-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
 @font-face{font-family:Fig;font-weight:300 900;font-display:swap;src:url(fonts/figtree-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+2000-206F}
-:root{--wall:#f3c98b;--motif:#edbb74;--ink:#1d3a30;--soft:#4d5a45;--cream:#fff6e3;--line:#d9b27a;--red:#b8283f;--redd:#8c1a2d;--green:#1f6b4f;--wood:#a8643a;color-scheme:light}
+:root{--ink:#14213d;--soft:#4c5a80;--cream:#fff;--line:#b9c8ee;--red:#d42a3f;--redd:#14213d;--green:#177a4f;color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:var(--ink);font:500 17px/1.5 Fig,system-ui,sans-serif;background-color:var(--wall);
-background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='96'%3E%3Cg fill='none' stroke='%23edbb74' stroke-width='5'%3E%3Cpath d='M36 6c16 14 16 28 0 42c-16-14-16-28 0-42z'/%3E%3Cpath d='M0 54c16 14 16 28 0 42M72 54c-16 14-16 28 0 42'/%3E%3C/g%3E%3C/svg%3E")}
-main{max-width:520px;margin:0 auto;padding:28px 18px 64px}
+html{background:linear-gradient(#1b2a6b,#3b52ad 70vh,#5a6fc4) fixed #1b2a6b}
+body{margin:0;min-height:100vh;position:relative;color:#fff;font:500 17px/1.5 Fig,system-ui,sans-serif;overflow-x:clip}
+.scene,.snow{position:fixed;left:0;right:0;pointer-events:none;z-index:-1}
+.scene{bottom:0;height:260px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22260%22%20viewBox%3D%220%200%201200%20260%22%3E%3Cpath%20d%3D%22M0%20130Q150%2050%20320%20110T640%2090T960%20110T1200%20130V260H0z%22%20fill%3D%22%235a6fc4%22/%3E%3Cg%20transform%3D%22translate%2860%20120%29%20scale%280.8%29%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M-5%2040h10v16h-10z%22%20fill%3D%22%237a4426%22/%3E%3Cpath%20d%3D%22M0%20-40L28%2012H14L34%2042H-34L-14%2012H-28z%22%20fill%3D%22%231f7f63%22/%3E%3Cpath%20d%3D%22M0%20-40L13%20-16Q6%20-10%200%20-16Q-6%20-10%20-13%20-16z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28395%20112%29%20scale%280.7%29%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M-5%2040h10v16h-10z%22%20fill%3D%22%237a4426%22/%3E%3Cpath%20d%3D%22M0%20-40L28%2012H14L34%2042H-34L-14%2012H-28z%22%20fill%3D%22%231f7f63%22/%3E%3Cpath%20d%3D%22M0%20-40L13%20-16Q6%20-10%200%20-16Q-6%20-10%20-13%20-16z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M150%2096h62v60h-62z%22%20fill%3D%22%23e8574f%22/%3E%3Cpath%20d%3D%22M192%2062h11v26h-11z%22%20fill%3D%22%23b8283f%22/%3E%3Cpath%20d%3D%22M141%2099L181.0%2062L221%2099z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M164.0%20110h14v15h-14zM186.0%20110h14v15h-14z%22%20fill%3D%22%23ffd34d%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M250%20112h52v60h-52z%22%20fill%3D%22%23f2a33c%22/%3E%3Cpath%20d%3D%22M282%2078h11v26h-11z%22%20fill%3D%22%23b8283f%22/%3E%3Cpath%20d%3D%22M241%20115L276.0%2078L311%20115z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M259.0%20126h14v15h-14zM281.0%20126h14v15h-14z%22%20fill%3D%22%23ffd34d%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28560%20100%29%20scale%280.9%29%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M-5%2040h10v16h-10z%22%20fill%3D%22%237a4426%22/%3E%3Cpath%20d%3D%22M0%20-40L28%2012H14L34%2042H-34L-14%2012H-28z%22%20fill%3D%22%231f7f63%22/%3E%3Cpath%20d%3D%22M0%20-40L13%20-16Q6%20-10%200%20-16Q-6%20-10%20-13%20-16z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M690%2092h64v60h-64z%22%20fill%3D%22%234fb3a5%22/%3E%3Cpath%20d%3D%22M734%2058h11v26h-11z%22%20fill%3D%22%238c4bb0%22/%3E%3Cpath%20d%3D%22M681%2095L722.0%2058L763%2095z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M705.0%20106h14v15h-14zM727.0%20106h14v15h-14z%22%20fill%3D%22%23ffd34d%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M800%20108h54v60h-54z%22%20fill%3D%22%23e8574f%22/%3E%3Cpath%20d%3D%22M834%2074h11v26h-11z%22%20fill%3D%22%23b8283f%22/%3E%3Cpath%20d%3D%22M791%20111L827.0%2074L863%20111z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M810.0%20122h14v15h-14zM832.0%20122h14v15h-14z%22%20fill%3D%22%23ffd34d%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28900%20112%29%20scale%280.75%29%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M-5%2040h10v16h-10z%22%20fill%3D%22%237a4426%22/%3E%3Cpath%20d%3D%22M0%20-40L28%2012H14L34%2042H-34L-14%2012H-28z%22%20fill%3D%22%231f7f63%22/%3E%3Cpath%20d%3D%22M0%20-40L13%20-16Q6%20-10%200%20-16Q-6%20-10%20-13%20-16z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%281110%20118%29%20scale%280.9%29%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M-5%2040h10v16h-10z%22%20fill%3D%22%237a4426%22/%3E%3Cpath%20d%3D%22M0%20-40L28%2012H14L34%2042H-34L-14%2012H-28z%22%20fill%3D%22%231f7f63%22/%3E%3Cpath%20d%3D%22M0%20-40L13%20-16Q6%20-10%200%20-16Q-6%20-10%20-13%20-16z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M985%20104h60v60h-60z%22%20fill%3D%22%23f2a33c%22/%3E%3Cpath%20d%3D%22M1025%2070h11v26h-11z%22%20fill%3D%22%238c4bb0%22/%3E%3Cpath%20d%3D%22M976%20107L1015.0%2070L1054%20107z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M998.0%20118h14v15h-14zM1020.0%20118h14v15h-14z%22%20fill%3D%22%23ffd34d%22/%3E%3C/g%3E%3Cpath%20d%3D%22M0%20175Q160%20130%20330%20165T680%20160T1000%20158T1200%20175V260H0z%22%20fill%3D%22%23dfe9ff%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M0%20215Q200%20180%20420%20208T860%20200T1200%20215V260H0z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E") center bottom/1200px 260px repeat-x}
+.snow{top:-400px;bottom:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22400%22%3E%3Ccircle%20cx%3D%22128%22%20cy%3D%22163%22%20r%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22253%22%20r%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%2242%22%20r%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22213%22%20cy%3D%22289%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%22121%22%20r%3D%223%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22282%22%20cy%3D%22192%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%2262%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%2221%22%20r%3D%223%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22141%22%20cy%3D%22147%22%20r%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%22166%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22329%22%20cy%3D%22382%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22318%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22351%22%20cy%3D%22206%22%20r%3D%223%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%2299%22%20r%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%22151%22%20r%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22288%22%20cy%3D%22161%22%20r%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%220.75%22/%3E%3C/svg%3E");}
+.snow.b{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22400%22%3E%3Ccircle%20cx%3D%22157%22%20cy%3D%22301%22%20r%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%22268%22%20cy%3D%22107%22%20r%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%22224%22%20cy%3D%22314%22%20r%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%22228%22%20cy%3D%22239%22%20r%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%22127%22%20cy%3D%22164%22%20r%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2249%22%20r%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%22244%22%20cy%3D%22328%22%20r%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%22273%22%20cy%3D%22281%22%20r%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%220.95%22/%3E%3C/svg%3E") 120px 0}
+@media (prefers-reduced-motion:no-preference){.snow{animation:fall 24s linear infinite}.snow.b{animation-duration:13s}@keyframes fall{to{transform:translateY(400px)}}}
+main{max-width:520px;margin:0 auto;padding:28px 18px 200px}
 h1,h2{font-family:Grand,Fig,sans-serif;font-weight:800;line-height:1.12;margin:0;text-wrap:balance;overflow-wrap:anywhere}
 h1{font-size:clamp(32px,9vw,42px)}h2{font-size:24px}
-p{margin:0}.lead{margin-top:8px;color:var(--ink)}
+p{margin:0}.lead{margin-top:8px}h1{text-shadow:0 4px 0 #14213d}
 .center{text-align:center}.stack>*+*{margin-top:16px}
-.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:12px 20px;border:0;border-radius:14px;background:var(--red);color:var(--cream);font:700 18px/1.2 Fig,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--redd)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:12px 20px;border:3px solid var(--ink);position:relative;border-radius:18px;background:var(--red);color:var(--cream);font:700 18px/1.2 Fig,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--redd)}
 .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--redd)}
-.btn.alt{background:var(--cream);color:var(--ink);box-shadow:0 4px 0 var(--line)}
+.btn.alt{background:#fff;color:var(--ink)}
+.btn:not(.alt):before{content:"";position:absolute;left:8px;right:8px;top:-5px;height:22px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2290%22%20height%3D%2222%22%3E%3Cpath%20d%3D%22M0%200H90V10Q82%2019%2074%2011Q66%205%2058%2013Q47%2023%2038%2012Q30%205%2022%2011Q10%2018%200%2010z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E") center top/90px 22px repeat-x;border-radius:9px 9px 0 0}
+.btn:not(.alt){min-height:62px;padding-top:20px}
 .btn:disabled{opacity:.55;cursor:default}
-.link{background:none;border:0;padding:12px 6px;font:600 16px Fig,sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.paper{background:var(--cream);border-radius:18px;padding:20px}
+.link{background:none;border:0;padding:12px 6px;font:600 16px Fig,sans-serif;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+:focus-visible{outline:3px solid #ffd34d;outline-offset:3px}
+.paper{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:22px;padding:20px}
 label,.lab{display:block;font-weight:700;margin-bottom:6px}
 input[type=text],textarea{width:100%;min-height:50px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:500 17px/1.4 Fig,sans-serif}
 input[type=text]:focus,textarea:focus{outline:none;border-color:var(--green)}
@@ -49,7 +56,7 @@ textarea{min-height:104px;resize:vertical}
  @keyframes hang{0%{transform:translateY(-60px) rotate(-18deg);opacity:0}45%{transform:none;opacity:1;rotate:14deg}70%{rotate:-7deg}100%{rotate:0deg}}
 }
 .rank{list-style:none;margin:12px 0 0;padding:0}
-.rank li{display:grid;grid-template-columns:28px 34px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #ecd9b4}
+.rank li{display:grid;grid-template-columns:28px 34px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #dbe4fa}
 .rank li:first-child{border:0}.rank svg{width:34px;height:40px}
 .rank b{overflow-wrap:anywhere;display:block;line-height:1.25}.num{font-variant-numeric:tabular-nums;font-weight:800}
 .lights{display:block;width:100%;height:auto;margin:0 0 18px}
@@ -60,16 +67,17 @@ textarea{min-height:104px;resize:vertical}
 .orns{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .orns button{padding:8px 2px;border:2px solid transparent;border-radius:12px;background:#fff;color:var(--ink);font:600 13px Fig,sans-serif;cursor:pointer}
 .orns svg{display:block;width:44px;height:52px;margin:0 auto 4px}
-.orns [aria-pressed=true]{border-color:var(--green);background:#e4f0df}
+.orns [aria-pressed=true]{border-color:var(--green);background:#dcf5e6}
 .nav{display:flex;gap:10px;margin-top:20px}.nav .btn{flex:1}
-.seg{display:flex;gap:6px;background:#f1dfb9;border-radius:12px;padding:4px}
+.seg{display:flex;gap:6px;background:#dfe7fb;border-radius:12px;padding:4px}
 .seg button{flex:1;min-height:44px;border:0;border-radius:9px;background:none;font:700 15px Fig,sans-serif;color:var(--ink);cursor:pointer}
 .seg [aria-pressed=true]{background:#fff}
 .choice{display:flex;gap:10px;align-items:center;margin-top:8px}
 .choice input[type=radio]{width:26px;height:26px;flex:none;accent-color:var(--green);margin:9px}
+.fill{width:100%;min-height:48px;margin-top:14px;border:2px dashed var(--green);border-radius:12px;background:#e9f8f0;color:#0f5c3a;font:700 16px Fig,sans-serif;cursor:pointer}
 .ideas{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .ideas button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;font:600 14px/1.3 Fig,sans-serif;color:var(--ink);cursor:pointer;text-align:left}
-.rev{padding:14px 0;border-top:1px solid #ecd9b4}.rev q{display:block;font-size:19px;font-weight:600;margin:2px 0 10px;overflow-wrap:anywhere}
+.rev{padding:14px 0;border-top:1px solid #dbe4fa}.rev q{display:block;font-size:19px;font-weight:600;margin:2px 0 10px;overflow-wrap:anywhere}
 .yn{display:flex;gap:8px}.yn button{flex:1;min-height:48px;border-radius:12px;border:2px solid var(--line);background:#fff;font:700 16px Fig,sans-serif;color:var(--ink);cursor:pointer}
 .yn .y[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.yn .n[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 details summary{cursor:pointer;font-weight:700;min-height:44px;padding:10px 0}
@@ -77,9 +85,11 @@ details summary{cursor:pointer;font-weight:700;min-height:44px;padding:10px 0}
 </style>
 </head>
 <body>
+<div class="scene"></div><div class="snow"></div><div class="snow b"></div>
 <main id="app"><p class="center">Ağaç süsleniyor…</p></main>
 <noscript>Bu sayfa için JavaScript gerekli.</noscript>
-<script src="config.js"></script>
-<script src="app.js"></script>
+<script src="config.js?v=2"></script>
+<script src="oneriler.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
